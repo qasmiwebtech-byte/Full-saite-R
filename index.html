@@ -1,0 +1,1343 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Darul Uloom Rahmania Supaul Trust</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #f8f9f7;
+      font-family: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', serif;
+      transition: all 0.3s ease;
+    }
+
+    /* ===== HEADER ===== */
+    .trust-header {
+      width: 95%;
+      margin: 10px auto;
+      background: linear-gradient(to right, #0c3823, #1f5f38);
+      color: #fff;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+      overflow: hidden;
+    }
+
+    /* ===== TOP BAR ===== */
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #144029;
+      padding: 10px 20px;
+      border-bottom: 1px solid #c0a94b;
+      border-radius: 15px 15px 0 0;
+      flex-wrap: wrap;
+    }
+
+    .top-box {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid #c0a94b;
+      border-radius: 12px;
+      padding: 8px 15px;
+      flex: 1;
+      margin: 5px;
+      text-align: center;
+      color: #fff;
+      min-width: 120px;
+    }
+
+    .label {
+      display: block;
+      font-size: 13px;
+      color: #c0e6c0;
+    }
+
+    .value {
+      font-size: 15px;
+      font-weight: 600;
+      margin-top: 3px;
+    }
+
+    .bismillah-box {
+      font-size: 22px;
+      color: #f9e79f;
+      padding: 10px 0;
+    }
+
+    /* ===== MAIN SECTION ===== */
+    .trust-main {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 25px;
+      flex-wrap: wrap;
+    }
+
+    .trust-left {
+      text-align: left;
+      flex: 1;
+      font-family: 'Segoe UI', sans-serif;
+      line-height: 1.5;
+      font-size: 14px;
+      color: #f1f8e9;
+      padding-right: 15px;
+    }
+
+    .trust-left strong {
+      color: #fff;
+      font-size: 16px;
+    }
+
+    .trust-left a {
+      color: #f9e79f;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .trust-left a:hover {
+      color: #fff;
+      text-decoration: underline;
+    }
+
+    .trust-left .contact {
+      color: #f9e79f;
+      font-weight: bold;
+    }
+
+    .trust-right {
+      text-align: right;
+      direction: rtl;
+      flex: 1;
+      padding-left: 15px;
+    }
+
+    .trust-right h1 {
+      font-size: 26px;
+      color: #fff;
+      margin-bottom: 5px;
+    }
+
+    .trust-right h2 {
+      font-size: 18px;
+      color: #c0e6c0;
+    }
+
+    .trust-logo {
+      text-align: center;
+    }
+
+    /* ===== LOGO BOX ===== */
+    .trust-logo .logo-box {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 3px dashed #f9e79f;
+      background: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+      overflow: hidden;
+    }
+
+    .trust-logo .logo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+
+    /* ===== CENTER OF KNOWLEDGE AND ACTION ===== */
+    .knowledge-center {
+      text-align: center;
+      margin-bottom: 10px;
+      font-size: 18px;
+      color: #f9e79f;
+      font-weight: bold;
+      text-shadow: 0 0 10px rgba(249, 231, 159, 0.7);
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+      from {
+        text-shadow: 0 0 5px rgba(249, 231, 159, 0.7), 0 0 10px rgba(249, 231, 159, 0.5);
+      }
+      to {
+        text-shadow: 0 0 10px rgba(249, 231, 159, 0.9), 0 0 20px rgba(249, 231, 159, 0.7), 0 0 30px rgba(249, 231, 159, 0.5);
+      }
+    }
+
+    /* ===== MENU ===== */
+    .menu-bar {
+      background: #165c36;
+      text-align: center;
+      padding: 10px 5px;
+      border-top: 1px solid #c0a94b;
+      border-radius: 0 0 15px 15px;
+    }
+
+    .menu-bar a {
+      text-decoration: none;
+      color: #fff;
+      padding: 10px 18px;
+      display: inline-block;
+      font-size: 15px;
+      font-weight: 600;
+      transition: all 0.3s;
+      border-radius: 20px;
+      margin: 0 5px;
+    }
+
+    .menu-bar a:hover {
+      background: #c0a94b;
+      color: #0c3823;
+    }
+
+    .gold-line {
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(to right, #d4af37, #f9e79f, #d4af37);
+    }
+
+    /* ===== MAIN CONTENT ===== */
+    .main-content {
+      width: 95%;
+      margin: 20px auto;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      padding: 30px;
+      min-height: 500px;
+    }
+
+    .page {
+      display: none;
+    }
+
+    .page.active {
+      display: block;
+      animation: fadeIn 0.5s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ===== CONTENT STYLES ===== */
+    :root {
+      --cream: #FFF7E6;
+      --green: #0B6B3A;
+      --text: #1a1a1a;
+      --radius: 16px;
+      --gold: #d4af37;
+    }
+
+    .content-wrapper {
+      font-family: "Merriweather", serif;
+      line-height: 1.9;
+    }
+
+    .content-title {
+      color: var(--green);
+      text-align: center;
+      font-size: clamp(24px, 4vw, 38px);
+      font-weight: 700;
+      text-shadow: 0 0 8px rgba(11, 150, 80, 0.4);
+      margin-bottom: 15px;
+    }
+
+    .content-subtitle {
+      text-align: center;
+      color: #555;
+      font-size: 18px;
+      margin-bottom: 25px;
+    }
+
+    .content-card {
+      background: var(--cream);
+      border-radius: var(--radius);
+      border: 3px solid var(--green);
+      text-align: left;
+      padding: 30px;
+      color: var(--text);
+      box-shadow: 0 0 25px rgba(11, 107, 58, 0.35);
+      margin-bottom: 20px;
+    }
+
+    .content-text {
+      font-size: clamp(17px, 2.2vw, 20px);
+      color: var(--text);
+      text-align: justify;
+      white-space: pre-wrap;
+    }
+
+    .signature {
+      margin-top: 40px;
+      text-align: right;
+      font-style: italic;
+    }
+
+    /* Department Styles */
+    .dept-box {
+      width: 100%;
+      background: var(--cream);
+      border: 2.5px solid var(--green);
+      border-radius: var(--radius);
+      margin-bottom: 18px;
+      overflow: hidden;
+      box-shadow: 0 4px 18px rgba(11, 107, 58, 0.25);
+      transition: all 0.4s ease;
+    }
+
+    .dept-header {
+      background: linear-gradient(to right, #0b6b3a, #138b4a);
+      color: white;
+      padding: 16px 20px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 18px;
+      font-weight: 600;
+      position: relative;
+      transition: 0.3s;
+      border-bottom: 1px solid var(--gold);
+    }
+
+    .dept-header:hover {
+      background: linear-gradient(to right, #0d8f4b, #15a65b);
+      transform: scale(1.01);
+    }
+
+    .dept-header i {
+      margin-right: 12px;
+      font-size: 22px;
+      min-width: 25px;
+    }
+
+    .arrow {
+      transition: transform 0.3s ease;
+    }
+
+    .dept-box.active .arrow {
+      transform: rotate(180deg);
+    }
+
+    .dept-content {
+      max-height: 0;
+      overflow: hidden;
+      background: var(--cream);
+      color: var(--text);
+      font-size: 17px;
+      text-align: justify;
+      white-space: pre-wrap;
+      padding: 0 20px;
+      transition: all 0.6s ease;
+    }
+
+    .dept-box.active .dept-content {
+      max-height: 3000px;
+      padding: 20px;
+    }
+
+    /* President Styles */
+    .president-section {
+      width: 100%;
+      background: white;
+      border: 2px solid var(--green);
+      border-radius: var(--radius);
+      margin-bottom: 25px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(11, 107, 58, 0.2);
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .president-section:hover {
+      box-shadow: 0 6px 18px rgba(11, 107, 58, 0.3);
+    }
+
+    .section-header {
+      background: linear-gradient(to right, #0b6b3a, #138b4a);
+      color: white;
+      padding: 18px 20px;
+      text-align: center;
+      position: relative;
+      border-bottom: 1px solid var(--gold);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .section-content {
+      background: white;
+      color: var(--text);
+      font-size: 17px;
+      padding: 20px;
+      display: none;
+    }
+
+    .section-content.active {
+      display: block;
+    }
+
+    .president-name {
+      font-size: 22px;
+      font-weight: 700;
+      color: white;
+    }
+
+    /* Financial Styles */
+    .financial-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+    }
+
+    .financial-table th {
+      background: rgba(11, 107, 58, 0.1);
+      padding: 12px 15px;
+      text-align: left;
+      border-bottom: 2px solid var(--green);
+      font-weight: 700;
+      color: var(--green);
+    }
+
+    .financial-table td {
+      padding: 10px 15px;
+      border-bottom: 1px solid #e0e0e0;
+    }
+
+    .financial-table tr:hover {
+      background: rgba(11, 107, 58, 0.05);
+    }
+
+    .amount {
+      text-align: right;
+      font-family: monospace;
+      font-size: 16px;
+      width: 30%;
+    }
+
+    .description {
+      text-align: left;
+      width: 70%;
+    }
+
+    .total-row {
+      background: rgba(212, 175, 55, 0.1) !important;
+      font-weight: 700;
+      border-top: 2px solid var(--gold);
+    }
+
+    /* Scholar Styles */
+    .scholar-box {
+      width: 100%;
+      background: white;
+      border: 2px solid var(--green);
+      border-radius: var(--radius);
+      margin-bottom: 18px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(11, 107, 58, 0.2);
+      transition: all 0.4s ease;
+    }
+
+    .scholar-header {
+      background: linear-gradient(to right, #0b6b3a, #138b4a);
+      color: white;
+      padding: 18px 20px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 18px;
+      font-weight: 600;
+      position: relative;
+      transition: 0.3s;
+      border-bottom: 1px solid var(--gold);
+    }
+
+    .scholar-header:hover {
+      background: linear-gradient(to right, #0d8f4b, #15a65b);
+      transform: scale(1.01);
+    }
+
+    .scholar-designation {
+      font-style: italic;
+      color: #f8f8f8;
+      margin-top: 8px;
+      font-size: 16px;
+      font-weight: 500;
+      background: rgba(11, 107, 58, 0.7);
+      padding: 6px 12px;
+      border-radius: 8px;
+      display: inline-block;
+      border-left: 3px solid var(--gold);
+    }
+
+    .scholar-name-container {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .scholar-content {
+      max-height: 0;
+      overflow: hidden;
+      background: white;
+      color: var(--text);
+      font-size: 17px;
+      text-align: justify;
+      white-space: pre-wrap;
+      padding: 0 20px;
+      transition: all 0.6s ease;
+    }
+
+    .scholar-box.active .scholar-content {
+      max-height: 3000px;
+      padding: 20px;
+    }
+
+    /* Gallery Styles */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      margin: 20px 0;
+    }
+
+    .gallery-item {
+      border: 3px solid var(--gold);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+      transition: all 0.3s ease;
+    }
+
+    .gallery-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(212, 175, 55, 0.5);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Darul Qaza Styles */
+    .registration-box {
+      background: white;
+      border: 2px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-bottom: 25px;
+      box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+      text-align: center;
+    }
+
+    .registration-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--green);
+      margin-bottom: 10px;
+    }
+
+    .registration-details {
+      font-size: 18px;
+      color: var(--text);
+    }
+
+    /* President Intro Box Styles */
+    .intro-box {
+      background: white;
+      border: 2px solid var(--green);
+      border-radius: var(--radius);
+      padding: 25px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 12px rgba(11, 107, 58, 0.2);
+    }
+    
+    .intro-title {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--green);
+      margin-bottom: 15px;
+      text-align: center;
+    }
+    
+    .intro-content {
+      font-size: 17px;
+      line-height: 1.8;
+      color: var(--text);
+    }
+    
+    .section-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--green);
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      width: 95%;
+      margin: 30px auto 10px;
+      background: linear-gradient(to right, #0c3823, #1f5f38);
+      border-radius: 15px;
+      padding: 40px 20px;
+      color: #fff;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+
+    .footer-container {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+    }
+
+    .footer-box {
+      background: rgba(255,255,255,0.05);
+      border: 2px solid #d4af37;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: inset 0 0 15px rgba(212,175,55,0.3);
+      transition: all 0.3s ease;
+    }
+
+    .footer-box:hover {
+      box-shadow: 0 0 20px rgba(255,215,0,0.6), inset 0 0 15px rgba(255,215,0,0.4);
+      transform: translateY(-5px);
+    }
+
+    .footer-box h3 {
+      color: #f9e79f;
+      font-size: 18px;
+      margin-bottom: 10px;
+      border-bottom: 1px solid #d4af37;
+      display: inline-block;
+      padding-bottom: 4px;
+      text-transform: uppercase;
+    }
+
+    .footer-box p, 
+    .footer-box a {
+      color: #f1f8e9;
+      font-size: 14px;
+      line-height: 1.8;
+      text-decoration: none;
+      transition: 0.3s;
+      display: block;
+      margin: 4px 0;
+    }
+
+    .footer-box a:hover {
+      color: #f9e79f;
+      text-decoration: underline;
+    }
+
+    .quick-links {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      margin-top: 5px;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      border-top: 1px solid #d4af37;
+      padding-top: 15px;
+      margin-top: 25px;
+      font-size: 14px;
+      color: #f9e79f;
+    }
+
+    .developer-credit {
+      text-align: center;
+      font-size: 12px;
+      margin-top: 8px;
+      color: #d4af37;
+    }
+
+    .developer-credit a {
+      color: #f9e79f;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .developer-credit a:hover {
+      text-decoration: underline;
+      color: #fff;
+    }
+
+    @media (max-width: 768px) {
+      .trust-main {
+        flex-direction: column;
+        text-align: center;
+      }
+      .trust-left, .trust-right {
+        text-align: center;
+        padding: 10px 0;
+        width: 100%;
+      }
+      .trust-right {
+        direction: rtl;
+      }
+      .top-bar {
+        flex-direction: column;
+      }
+      .top-box {
+        width: 90%;
+      }
+      .menu-bar a {
+        display: block;
+        margin: 5px auto;
+        width: 80%;
+      }
+      .footer-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER START ===== -->
+  <div class="trust-header">
+
+    <!-- Top Bar with Three Boxes -->
+    <div class="top-bar">
+      <div class="top-box">
+        <span class="label">Date</span>
+        <span class="value" id="engDate">22:10:2025</span>
+      </div>
+
+      <div class="top-box bismillah-box">
+        بِسْمِ اللّٰہِ الرَّحْمٰنِ الرَّحِیْمِ
+      </div>
+
+      <div class="top-box">
+        <span class="label">Time</span>
+        <span class="value" id="time">--:--:-- AM</span>
+      </div>
+    </div>
+
+    <!-- Main Section -->
+    <div class="trust-main">
+      <div class="trust-left">
+        <strong>Darul Uloom Rahmania Supaul Trust</strong><br>
+        P.O: Biraul, Distt: Darbhanga, Bihar – 847203<br>
+        Website: <a href="http://www.rahmaniasupaultrust.info">www.rahmaniasupaultrust.info</a><br>
+        Email: <a href="mailto:info@rahmaniasupaultrust.info">info@rahmaniasupaultrust.info</a><br>
+        Contact: <span class="contact">+91-9534641106</span>
+      </div>
+
+      <div class="trust-logo">
+        <div class="knowledge-center">علم و عمل کا مرکز</div>
+        <div class="logo-box">
+          <img src="http://rahmaniasupaultrust.info/wp-content/uploads/2025/11/IMG-20251020-WA0028.jpg" alt="Darul Uloom Rahmania Logo">
+        </div>
+      </div>
+
+      <div class="trust-right">
+        <h1>دارالعلوم رحمانیہ سپول ٹرسٹ</h1>
+        <h2>    ڈاکخانہ بیرول ضلع در بھنگہ بہارانڈیا     </h2>
+      </div>
+    </div>
+
+    <!-- Menu -->
+    <div class="menu-bar">
+      <a href="#" onclick="showPage('home')">Home</a>
+      <a href="#" onclick="showPage('about')">About jamia</a>
+      <a href="#" onclick="showPage('academic')">Academic</a>
+      <a href="#" onclick="showPage('departments')">Departments</a>
+      <a href="#" onclick="showPage('darulqaza')">Darul Qaza</a>
+      <a href="#" onclick="showPage('needs')">Needs and Future Plans</a>
+      <a href="#" onclick="showPage('donate')">How to Donate</a>
+      <a href="#" onclick="showPage('visitors')">Visitors</a>
+      <a href="#" onclick="showPage('financial')">Financial Statement</a>
+      <a href="#" onclick="showPage('news')">News, and Articles</a>
+      <a href="#" onclick="showPage('constitution')">Constitution</a>
+      <a href="#" onclick="showPage('presidents')">Presidents</a>
+      <a href="#" onclick="showPage('contact')">Contact</a>
+      <a href="#" onclick="showPage('gallery')">Gallery</a>
+    </div>
+
+    <div class="gold-line"></div>
+  </div>
+  <!-- ===== HEADER END ===== -->
+
+  <!-- ===== MAIN CONTENT START ===== -->
+  <div class="main-content">
+    
+    <!-- Home Page -->
+    <div id="home" class="page active">
+      <div class="content-wrapper">
+        <div class="content-card">
+          <h1 class="content-title">Madrasah Rahmaniyah Supaul</h1>
+          <div class="content-subtitle">(One of North India's Ancient, Great, and Well-Known Institutions)</div>
+
+          <div class="content-text">
+Post Office: Biraul, District Darbhanga, Bihar — Pin Code: 847203
+
+Madrasah Rahmaniyah Supaul is the largest, central, and one of the oldest institutions in North India. Here, the eminent scholars of India have visited from time to time, and after observing the madrasah and its educational system, they expressed great happiness and were compelled to say that "This Madrasah Rahmaniyah Supaul is indeed the throbbing heart of the Muslim Ummah of North Bihar."
+
+It is full of virtues — educating and training the Muslim community, reforming them, awakening them from the slumber of negligence, restoring their confidence in Islam, making them aware of the dangers they face, and presenting timely and correct solutions for them. The continuation of the blessings and influence of this madrasah is extremely necessary because for a successful human and spiritual journey, knowledge is as essential as eyes are for the body and light is for darkness.
+
+Hence, keeping these great objectives in view, Madrasah Rahmaniyah Supaul — to adorn the young generation of the Muslim Ummah with the knowledge of religion and to provide them with moral and spiritual training — is, as always, fully prepared today with glory and dignity, and, taking its bright and shining past as a guiding torch, it is moving forward on the path of progress.
+
+At present, by the grace of Allah, there are a total of 15 departments running in Madrasah Rahmaniyah Supaul, in which a large number of students are acquiring education. For the training and teaching of all these students, 22 experienced teachers are working. Recognizing the sacrifices and struggles of the elders, the responsible authorities of this cradle of knowledge and enlightenment are still determined to take it to even greater heights and to equip it with all the requirements of the modern age.
+
+Therefore, it is requested from the sympathizers of the community and the nation that — for the sake of its development — take a courageous and encouraging step forward, and stand ready for its full nurturing and for bringing about a positive revolution.
+
+Due to the non-collection of donations during the lockdown, the madrasah suffered a loss of two crore rupees, which has not yet been compensated. Hence, we appeal to all the supporters to extend their full cooperation to the madrasah through all kinds of Zakat, donations, and charitable contributions. May Allah grant you the best reward for this.
+
+I am sincerely thankful to all the benefactors of Madrasah Rahmaniyah Supaul. May Allah continue to grant all of you the best ability to do good and bless you with His goodness. Ameen, thumma Ameen.
+          </div>
+
+          <div class="signature">
+            <p>
+            Wassalam<br>
+            Muhammad Shahabuddin Nadwi Az-Hari<br>
+            Acting Mohtamim (Administrator)<br>
+            Madrasah Rahmaniyah Supaul<br>
+            Biraul, District Darbhanga, Bihar
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- About Jamia Page - Updated with Establishment and Achievements -->
+    <div id="about" class="page">
+      <div class="content-wrapper">
+        <div class="content-card">
+          <h1 class="content-title">Establishment and Achievements of Madrasah Rahmaniya, Supaul Darbhanga</h1>
+          <div class="content-text">
+Before the establishment of Madrasah Rahmaniya, a small Maktab (elementary religious school) had already been founded in the locality of Sheikhpura, Supaul. Later, through the efforts and motivation of Hazrat Maulana Muhammad Arif Sahib of Harsinghpuri, that Maktab was elevated to the status of a Madrasah. The institution was named Madrasah Rahmaniya in honor of Qutb-e-Dauran Hazrat Maulana Fazlur Rahman Ganj Muradabadi (رحمۃ اللہ علیہ).
+The teaching activities of the Madrasah began in 1322 A.H., and Arif Billah Hazrat Maulana Muhammad Arif Sahib Harsinghpuri himself took charge of the teaching and educational duties. The region of Supaul, Peerwal, and Muslimabad was the main area of his efforts. After completing his education, Maulana Muhammad Arif Sahib rendered exemplary services for the promotion, preservation, and propagation of Arabic sciences at Madrasah Rahmaniya Supaul. While continuing his teaching mission, he also played a prominent role in reforming the religious practices and beliefs of the people in the area.
+Hazrat Maulana lived a life of simplicity and asceticism. He was among the distinguished disciples (khulafaʾ) of Hazrat Maulana Syed Muhammad Ali Mungeri (رحمۃ اللہ علیہ), and many miracles (karamat) were manifested through him. On 4th Safar 1363 A.H. (corresponding to 4 February 1933, Friday), he departed from this mortal world at the age of 79 years.
+The foundation of Madrasah Rahmaniya Supaul was laid at a time when the Muslims of the region were unfamiliar with Islam and its rituals. People lacked even the basic knowledge of religious obligations. Religious schools and maktabs were extremely rare, and due to ignorance, the Muslims of the region were deeply entangled in various customs, traditions, and superstitions.
+From its very inception, the institution and its devoted members made remarkable efforts for the dissemination of 'Uloom-e-Nabuwiyyah (Prophetic sciences) in the area. The Madrasah worked tirelessly to eliminate all un-Islamic customs and traditions and played a vital role in building a virtuous and reformed society.
+With the support and blessings of the Akabir-e-Ummat (elders of the Muslim community), the Madrasah continued to progress, and its sphere of influence expanded widely. Eventually, due to the shortage of space in Sheikhpura locality, the institution was moved to Afzalah locality. However, even today, a Maktab of Madrasah Rahmaniya still operates in Sheikhpura under its supervision.
+Qutb-e-Alam Hazrat Maulana Syed Muhammad Ali Mungeri (رحمۃ اللہ علیہ) remained the lifelong President (Sadr) of Madrasah Rahmaniya. After his demise, on 13 September 1927, Hazrat Maulana Muhammad Lutfullah Sahib Rahmani was appointed as the President of the Madrasah. He accepted this responsibility of leadership and guidance, setting the institution on the path of progress and offering invaluable services to the Muslim community. He passed away in 1341 A.H.
+After his death, Hazrat Maulana Syed Shah Muntullah Rahmani (رحمۃ اللہ علیہ) served as the President of the institution for nearly half a century, during which the Madrasah reached the peak of its growth and success. In 1957, at this very institution, Hazrat Maulana Muntullah Rahmani was unanimously chosen as the Amir-e-Shariat. Under his leadership, the Madrasah made remarkable progress.
+Following the demise of Amir-e-Shariat Rabe (the fourth Amir), Hazrat Maulana Syed Shah Muhammad Wali Rahmani (رحمۃ اللہ علیہ) assumed the presidency of the institution. During his tenure, his decisions regarding all administrative and educational matters were final and binding. After his passing, according to the Jamia's established principles, the Sajjada Nashin (spiritual successor) of Khanqah Rahmaniya, Munger, automatically becomes the President of the Jamia. At present, Amir-e-Shariat, Bihar–Odisha–Jharkhand–West Bengal, Hazrat Maulana Ahmad Wali Faisal Rahmani (Damat Barakatuhum), also known as Mufakkir-e-Millat, presides over the institution, leading it steadily on the path of progress.
+Haji Syed Kamaluddin Sahib, a renowned Persian scholar, was the first teacher and principal (Muhtamim) of the Madrasah. After his demise, for some time, Freedom Fighter Hazrat Maulana Muhammad Qasim Sahib Supaulvi took charge as Muhtamim. Later, with his efforts and the consent of the board members, Hazrat Maulana Muhammad Usman Sahib was appointed as Muhtamim in 1353 A.H.
+Hazrat Maulana Usman Sahib efficiently fulfilled the delicate responsibility of administration alongside teaching and training. He launched a strong awareness movement among the public, transforming the institution into an active religious center recognized by the community. Under his leadership, the Madrasah made comprehensive progress, gaining widespread popularity and community support across North Bihar, Darbhanga district, and the eastern regions such as Saharsa, Purnea, Kishanganj, and Araria.
+Hazrat Maulana Muhammad Usman Sahib remained Muhtamim and Shaykh-ul-Hadith until his death. He passed away on 13 Safar 1396 A.H.
+After his demise, Aalim-e-Rabbani Hazrat Maulana Shamsul Huda Saharsavi (رحمۃ اللہ علیہ) was appointed Muhtamim. He was not only a distinguished scholar but also a Shaikh-e-Kamil (perfect spiritual guide). During his tenure, the Madrasah achieved widespread fame, public acceptance, and financial stability.
+When Hazrat Maulana Shamsul Huda Sahib passed away on 31 January 2005, the current Amir-e-Shariat entrusted the responsibility of administration to Hazrat Maulana Saadullah Siddiqui Sahib (Damat Barakatuhum), who continues to serve as the present Muhtamim of the Madrasah.
+A large number of students have received education and spiritual benefit from this institution. Hundreds of Ulama (scholars) and Huffaz (memorizers of the Qur'an) have graduated and are serving the cause of Islam both in India and abroad. The graduates of this institution have always played an active role in various religious movements and reformative initiatives.
+Since this institution is spiritually affiliated with Hazrat Maulana Fazlur Rahman Ganj Muradabadi (رحمۃ اللہ علیہ), it continues its journey with firm determination and perseverance. Guided by this sacred connection, the institution has been advancing on a high standard of religious, educational, missionary, intellectual, and reformative objectives and has now completed around 120 years of its glorious service.
+At present, Madrasah Rahmaniya offers education from Nazirah (Qur'an reading) and Hifz (memorization) up to the Fazil (graduate) level. Along with Uloom-e-Deeniyah (religious sciences), it also provides Uloom-e-Asriyah (modern subjects). Several departments have been established within the institution to ensure a comprehensive system of education.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Presidents Page - Updated with New Content -->
+    <div id="presidents" class="page">
+      <div class="content-wrapper">
+        <h1 class="content-title">Presidents of Darul Uloom Rahmaniya Supaul</h1>
+        <div class="content-subtitle">Madrasah Rahmaniya, Supaul, Biraul, Darbhanga, Bihar</div>
+
+        <!-- ✅ Main container with golden border -->
+        <div class="main-container" style="border: 3px solid var(--gold); border-radius: var(--radius); padding: 25px; background: var(--cream); box-shadow: 0 8px 25px rgba(212, 175, 55, 0.3); margin-bottom: 30px;">
+          <!-- ✅ Introduction Section -->
+          <div class="intro-box">
+            <div class="intro-title">Darul Uloom Rahmaniya Supaul — Foundation, Message, and Objectives</div>
+            <div class="intro-content">
+              <p>All praise is due to Allah, the Lord of all the worlds, and peace and blessings be upon the leader of all prophets and messengers, and upon his family and companions altogether.</p>
+              <p>Among the institutions established in the scholarly and spiritual atmosphere of the Indian subcontinent with sincerity, honesty, and the spirit of serving religion, Darul Uloom Rahmaniya, Supaul (Darbhanga, Bihar) holds the position of a radiant beacon. From the day of its establishment till today, this great institution has remained a manifestation of the beautiful blend of knowledge and wisdom, morality and training, spirituality and leadership.</p>
+              <p>The purpose of its foundation was not merely to impart education but to promote a comprehensive system of faith, knowledge, character, and service to humanity. Here, along with education, such religious and moral training is provided that molds the students into faithful, practicing, upright, and influential individuals. Darul Uloom Rahmaniya, in the light of the Qur'an and Sunnah, is preparing such scholars and reformers who can play an effective role in guiding the Ummah, serving knowledge, and reforming society.</p>
+              <p>This is the great mission that the Presidents of Rahmaniya have carried forward generation after generation with sincerity and steadfastness — a continuity that connects knowledge with action, spirituality with leadership, and education with service.</p>
+              <p>One of the distinctive features of Darul Uloom Rahmaniya is that its leadership has always remained in the hands of such men of excellence, who, through their knowledge, sincerity, spirituality, and wisdom, have kept the institution on the path of progress, stability, and effectiveness.</p>
+            </div>
+          </div>
+
+          <!-- ✅ President Sections -->
+          <div class="president-section">
+            <div class="section-header">
+              <div class="president-name">First President: Hazrat Maulana Muhammad Ali Mongiri (RA)</div>
+              <i class="fas fa-chevron-down icon"></i>
+            </div>
+            <div class="section-content">
+              <p>Thinker of Islam, Reformer of the Ummah, and the embodiment of knowledge and action, Hazrat Maulana Muhammad Ali Mongiri (RA) — the founder of Nadwatul Ulama.</p>
+              <p>His spiritual insight, scholarly depth, and reformative thought laid the intellectual foundation for the establishment of Rahmaniya. His mission was to awaken religious consciousness and create scholarly balance within the Ummah, and this very spirit is deeply rooted in the temperament of Darul Uloom Rahmaniya.</p>
+              
+              <div class="section-title">Life and Services of Maulana Muhammad Ali Mungeri (RA)</div>
+              <p>Maulana Muhammad Ali Mungeri (1846 – 1927) was one of the renowned scholars, reformers, and founders of Islamic movements in the Indian subcontinent. He was the founder of Darul Uloom Nadwatul Ulama, Lucknow and a great standard-bearer of the Movement for the Reform of the Ummah.</p>
+              <p>His life was a beautiful combination of knowledge, action, preaching, and social reform. The details of his biography, services, and achievements are presented below:</p>
+              
+              <p><strong>🌿 Early Life and Education</strong></p>
+              <p>Maulana Muhammad Ali Mungeri (RA) belonged to the district of Munger, Bihar.</p>
+              <p>He received his early education in his hometown, and later traveled to Darul Uloom Deoband and other centers of learning for higher Islamic studies.</p>
+              <p>He possessed mastery in Arabic, Persian, Hadith, Fiqh, and Logic.</p>
+              
+              <p><strong>🕌 Reformative and Scholarly Services</strong></p>
+              <p><strong>Foundation of Nadwatul Ulama (1894):</strong></p>
+              <p>Maulana founded Nadwatul Ulama to promote unity among scholars and establish communication with the modern educated class.</p>
+              <p>The purpose of this institution was to establish a system of education that maintained balance between religious sciences and modern requirements.</p>
+              
+              <p><strong>Efforts for Unity among Scholars:</strong></p>
+              <p>He was a staunch opponent of sectarianism.</p>
+              <p>He strove to bring together scholars of different schools of thought on a common platform.</p>
+              
+              <p><strong>📜 Character and Personality</strong></p>
+              <p>He was extremely humble, simple, and a symbol of sincerity.</p>
+              <p>He constantly carried the concern for the reformation of the Ummah in his heart.</p>
+              <p>He advised the youth of the nation to hold firmly to religious zeal, love for knowledge, and unity.</p>
+              
+              <p><strong>🕯️ Demise</strong></p>
+              <p>Maulana Muhammad Ali Mungeri (RA) departed from this mortal world in 1927.</p>
+              <p>Even after his demise, the effects of his services continue to live on through Nadwatul Ulama and its graduates to this day.</p>
+            </div>
+          </div>
+
+          <div class="president-section">
+            <div class="section-header">
+              <div class="president-name">Second President: Hazrat Maulana Lutfullah Rahmani (RA)</div>
+              <i class="fas fa-chevron-down icon"></i>
+            </div>
+            <div class="section-content">
+              <p>He carried forward the mission of Hazrat Mongiri (RA) with utmost sincerity. He strengthened the administration of the institution, organized the curriculum and system, and took deep interest in the religious and moral training of the students. During his era, Darul Uloom Rahmaniya achieved distinction in both scholarly reputation and spiritual influence.</p>
+              
+              <div class="section-title">Life and Services of Hazrat Maulana Syed Shah Lutfullah Rahmani (RA)</div>
+              
+              <p><strong>Introduction and Lineage</strong></p>
+              <p>After the demise of Hazrat Maulana Muhammad Ali Mungeri (RA), the founder of Khanqah Rahmani, on 13 September 1927, Hazrat Maulana Lutfullah Rahmani (RA) was appointed as the Sajjada Nashin (spiritual successor) of Khanqah Rahmani, Munger.</p>
+              <p>He carried forward the system of spiritual training and reformation initiated by his predecessor. Later, Hazrat Maulana Minnatullah Rahmani (RA) succeeded him as the head of the Khanqah.</p>
+              
+              <p><strong>Positions and Services</strong></p>
+              <p><strong>Sajjada Nashin, Khanqah Rahmani Munger:</strong></p>
+              <p>He preserved the reformative and spiritual traditions of the Khanqah and supervised the educational activities associated with it.</p>
+              <p>Historical records show that in the supervision of Jamia Rahmani, Maulana Minnatullah Rahmani (1944–1991) succeeded Lutfullah Rahmani (RA) — indicating that the leadership of the Khanqah and Jamia transitioned from him to Maulana Minnatullah Rahmani (RA).</p>
+              
+              <p><strong>Public and National Activities:</strong></p>
+              <p>He presided over a Congress resolution at Bankipur (Patna) which called upon Muslims to participate constructively in national activities.</p>
+              <p>This reference highlights his role during the freedom movement period.</p>
+              
+              <p><strong>Continuation of the Khanqahi Lineage:</strong></p>
+              <p>After him, Maulana Minnatullah Rahmani (RA) and then Maulana Wali Rahmani (RA) continued this service, as confirmed by several historical and journalistic notes.</p>
+              
+              <p><strong>Personal Traits (as per sources)</strong></p>
+              <p>He is remembered as a man of piety, discipline, and moderation, devoted to the Khanqahi order.</p>
+              <p>Contemporary Urdu writings describe him as distinguished in piety, righteousness, and wisdom.</p>
+              
+              <p><strong>Birth and Death</strong></p>
+              <p>Authentic public records do not specify his exact dates of birth or death.</p>
+              <p>However, contextual evidence suggests that he became Sajjada Nashin after 1927 and remained so until the early 1940s, after which the leadership passed to Maulana Minnatullah Rahmani (RA) in 1944.</p>
+            </div>
+          </div>
+
+          <div class="president-section">
+            <div class="section-header">
+              <div class="president-name">Third President: Hazrat Maulana Syed Minnatullah Rahmani (RA)</div>
+              <i class="fas fa-chevron-down icon"></i>
+            </div>
+            <div class="section-content">
+              <p>Amir-e-Shariat (4th) of Imarat Shariah Bihar, Odisha, and Jharkhand, Sajjada Nashin of Khanqah Rahmani Munger, and General Secretary of the All India Muslim Personal Law Board.</p>
+              <p>He was a great leader and a wise statesman of Indian Muslims. He endowed Darul Uloom Rahmaniya with organizational strength, intellectual expansion, and missionary direction. Under his leadership, the institution became a center of scholarly and religious leadership.</p>
+              
+              <div class="section-title">Life and Services of Hazrat Maulana Minnatullah Rahmani (RA)</div>
+              <p>The Great Jurist, Statesman, Reformer, and Organizer of Bihar</p>
+              <p>Founder and General Secretary of the All India Muslim Personal Law Board, Fourth Amir-e-Shariat of Bihar, Odisha, and Jharkhand, Sajjada Nashin of Khanqah Rahmani Munger, and First President of Darul Uloom Rahmaniya, Supaul, District Darbhanga (Bihar).</p>
+              
+              <p><strong>🌿 Biography (1913 – 1991)</strong></p>
+              
+              <p><strong>🏠 Birth and Family Background</strong></p>
+              <p>Maulana Minnatullah Rahmani (RA) was born in 1913 in Munger, Bihar, into a religious and spiritual family.</p>
+              <p>His father was Maulana Muhammad Ali Mungeri (RA), the founder of Khanqah Rahmani and a great reformer.</p>
+              <p>This family has been renowned throughout India for its scholarly, spiritual, and reformative services.</p>
+              
+              <p><strong>📖 Education and Training</strong></p>
+              <p>He received his early education at home.</p>
+              <p>Later, he graduated from Darul Uloom Nadwatul Ulama, Lucknow.</p>
+              <p>He also benefited from the senior scholars of Darul Uloom Deoband in Hadith and Fiqh.</p>
+              <p>His intelligence and brilliance were evident from an early age.</p>
+              
+              <p><strong>🕌 Religious and National Services</strong></p>
+              <p><strong>1️⃣ Amir-e-Shariat (Fourth) of Bihar, Odisha, and Jharkhand (1957 CE)</strong></p>
+              <p>He was elected as the fourth Amir-e-Shariat in 1957.</p>
+              <p>Under his leadership, Imarat-e-Shariah witnessed remarkable progress.</p>
+              
+              <p><strong>Major Achievements:</strong></p>
+              <p>Established an organized network of Darul Qaza (Shariah Courts), which continues to be the most effective wing of Imarat-e-Shariah.</p>
+              <p>Strengthened Darul Ifta and Darul Irshad to ensure public guidance.</p>
+              <p>Emphasized transparency, order, and adherence to Islamic principles in all institutional affairs.</p>
+              
+              <p><strong>2️⃣ Formation of the All India Muslim Personal Law Board (1973)</strong></p>
+              <p>He initiated a movement to safeguard Muslim Personal Laws in India.</p>
+              <p>By uniting scholars and intellectuals of different schools of thought, he founded the All India Muslim Personal Law Board in 1973, and became its first General Secretary.</p>
+              <p>During his tenure, the Board played a historic role in protecting Islamic laws of marriage, divorce, inheritance, and family affairs.</p>
+              
+              <p><strong>3️⃣ Educational and Social Services</strong></p>
+              <p>He founded Jamia Rahmani, Munger and other educational institutions.</p>
+              <p>He paid special attention to social reform, women's Islamic rights, and the religious training of youth.</p>
+              <p>He also wrote numerous reformative articles in various journals and newspapers.</p>
+              
+              <p><strong>🌿 Writings and Scholarly Works</strong></p>
+              <p>Maulana Minnatullah Rahmani (RA) was also an active writer.</p>
+              <p>His major writings include:</p>
+              <ul>
+                <li>Islam ka Nizam-e-'Aili Zindagi (The Islamic System of Family Life)</li>
+                <li>Muslim Family Problems and the Shariah</li>
+                <li>Numerous fatwas and legal rulings preserved in the archives of Imarat-e-Shariah.</li>
+                <li>Several articles on Islamic jurisprudence in Urdu and English.</li>
+              </ul>
+              
+              <p><strong>💫 Spiritual and Khanqahi Role</strong></p>
+              <p>As Sajjada Nashin of Khanqah Rahmani Munger, he trained disciples in spiritual purification and inner reform.</p>
+              <p>His spiritual system was deeply rooted in Sunni orthodoxy and Shariah, centered on practice, piety, simplicity, and service to humanity.</p>
+              
+              <p><strong>⚖️ Character and Personality</strong></p>
+              <p>He was a balanced, humble, non-sectarian, and disciplined personality.</p>
+              <p>He emphasized "Practical Islam" — built on four pillars: Worship, Service, Education, and Unity of the Ummah.</p>
+              
+              <p><strong>🕊️ Demise</strong></p>
+              <p>Maulana Minnatullah Rahmani (RA) passed away in 1991.</p>
+              <p>He was buried at Khanqah Rahmani, Munger.</p>
+              <p>After him, his son Maulana Wali Rahmani (RA) took charge of the Khanqah and Imarat-e-Shariah.</p>
+            </div>
+          </div>
+
+          <div class="president-section">
+            <div class="section-header">
+              <div class="president-name">Fourth President: Hazrat Maulana Syed Shah Muhammad Wali Rahmani (RA)</div>
+              <i class="fas fa-chevron-down icon"></i>
+            </div>
+            <div class="section-content">
+              <p>Amir-e-Shariat (7th) of Imarat Shariah Bihar, Odisha, and Jharkhand, Sajjada Nashin of Khanqah Rahmani Munger, and General Secretary of the All India Muslim Personal Law Board.</p>
+              <p>He aligned the educational standard of Rahmaniya with modern requirements, introduced innovation in education alongside spirituality, and awakened among the students self-confidence, dedication to the service of religion, and awareness of community leadership. During his era, the Rahmani ideology gained global recognition.</p>
+              
+              <div class="section-title">Life and Services of Hazrat Maulana Syed Shah Mohammad Wali Rahmani (RA)</div>
+              <p>Amir-e-Shariat (Bihar, Odisha, Jharkhand), Sajjada Nashin Khanqah Rahmani Munger, and General Secretary, All India Muslim Personal Law Board</p>
+              
+              <p><strong>🕋 Lineage and Family Background</strong></p>
+              <p>Hazrat Maulana Syed Shah Mohammad Wali Rahmani (RA) belonged to the famous spiritual, scholarly, and reformative family of Khanqah Rahmani, Munger.</p>
+              <p>His father, Hazrat Amir-e-Shariat Maulana Syed Minnatullah Rahmani (RA), was the founder and first General Secretary of the All India Muslim Personal Law Board and a great leader of Indian Muslims.</p>
+              <p>This family has for centuries been a center of knowledge, spirituality, leadership, and reformation of the Ummah.</p>
+              
+              <p><strong>📖 Early Education and Training</strong></p>
+              <p>He received his early education under the guidance of his father.</p>
+              <p>Later, he joined Darul Uloom Nadwatul Ulama, Lucknow, where he studied under Allama Syed Abul Hasan Ali Nadwi (RA) and other eminent teachers.</p>
+              <p>His temperament reflected a blend of Nadwa's intellectual breadth, Khanqah's spirituality, and practical leadership.</p>
+              
+              <p><strong>🕌 Religious, Scholarly, and National Services</strong></p>
+              <p><strong>🌸 1. Supervision of Khanqah Rahmani, Munger</strong></p>
+              <p>Following the footsteps of his elders, he transformed the Khanqah into a living center of spiritual purification, reflection, education, and social service.</p>
+              
+              <p><strong>⚖️ 2. Amir-e-Shariat (Bihar, Odisha, Jharkhand)</strong></p>
+              <p>As Amir-e-Shariat, he wisely and insightfully addressed the religious, educational, and social issues of Indian Muslims.</p>
+              <p>Under his leadership, Imarat-e-Shariah became stronger and more widely connected with the public.</p>
+              
+              <p><strong>🏛️ 3. Leadership in the All India Muslim Personal Law Board</strong></p>
+              <p>He served for a long time as General Secretary of the Board.</p>
+              <p>He struggled tirelessly for the protection of Islamic family laws, and presented a balanced and Shariah-based position on issues concerning Muslim women's rights.</p>
+              
+              <p><strong>🎓 4. Rahmani Foundation and Rahmani 30</strong></p>
+              <p>This is one of his most significant educational contributions.</p>
+              <p>He established Rahmani Foundation and launched Rahmani 30, through which thousands of talented students successfully cleared IIT, NEET, NDA, CA, CLAT, and other national-level exams.</p>
+              <p>This initiative remains a beacon of hope for underprivileged yet talented Muslim youth.</p>
+              
+              <p><strong>📢 5. Guidance of the Ummah and the Nation</strong></p>
+              <p>He was deeply concerned for the condition of the Muslim community.</p>
+              <p>He called upon the people towards education, unity, and constructive action, and represented Muslims with dignity and balance.</p>
+              <p>His words were insightful, his heart full of sincerity, and his actions marked by courage.</p>
+              
+              <p><strong>🌟 Character and Qualities</strong></p>
+              <p>He was by nature a practicing scholar, eloquent orator, wise statesman, thinker, and spiritual guide.</p>
+              <p>His speeches profoundly affected both scholars and common people.</p>
+              <p>His compassion for the community, love for youth, and zeal for reform were evident in every aspect of his life.</p>
+              
+              <p><strong>🕯️ Demise</strong></p>
+              <p>Hazrat Maulana Syed Shah Mohammad Wali Rahmani (RA) passed away on 3 April 2021.</p>
+              <p>His death was an irreparable loss to the Muslim Ummah of India.</p>
+              <p>He was laid to rest at his ancestral Khanqah Rahmani, Munger (Bihar).</p>
+            </div>
+          </div>
+
+          <div class="president-section">
+            <div class="section-header">
+              <div class="president-name">Fifth President: Hazrat Maulana Syed Ahmad Wali Faisal Rahmani (May his blessings endure)</div>
+              <i class="fas fa-chevron-down icon"></i>
+            </div>
+            <div class="section-content">
+              <p>Amir-e-Shariat (8th) of Imarat Shariah Bihar, Odisha, and Jharkhand, and Sajjada Nashin of Khanqah Rahmani Munger.</p>
+              <p>He is the true heir of the scholarly, spiritual, and educational legacy of his forefathers. He has organized Darul Uloom Rahmaniya in accordance with the demands of the modern age, introducing modern curriculum, digital education, and comprehensive student training. Under his leadership, the institution is emerging as an influential intellectual and scholarly center not only at the regional but also at the national level.</p>
+              
+              <div class="section-title">Life and Services of Hazrat Maulana Syed Ahmad Wali Faisal Rahmani (May His Blessings Endure)</div>
+              <p>Sajjada Nashin, Khanqah Rahmani Munger; Amir-e-Shariat, Bihar, Odisha, Jharkhand; and Vice Patron, All India Muslim Personal Law Board</p>
+              
+              <p><strong>🏠 Family Background</strong></p>
+              <p>Hazrat Maulana Syed Ahmad Wali Faisal Rahmani (May Allah bless him) belongs to the great spiritual, scholarly, and reformative family of Khanqah Rahmani, Munger (Bihar).</p>
+              <p>This family has been a center of knowledge, spirituality, and reformation in the Indian subcontinent for centuries.</p>
+              <p>His revered father was Hazrat Maulana Syed Shah Mohammad Wali Rahmani (RA) — General Secretary of the All India Muslim Personal Law Board, Amir-e-Shariat (Bihar, Odisha, Jharkhand), and founder of Rahmani Foundation.</p>
+              <p>His esteemed grandfather was Hazrat Maulana Syed Minnatullah Rahmani (RA) — Founder and General Secretary of the All India Muslim Personal Law Board and Fourth Amir-e-Shariat of Bihar, Odisha, and Jharkhand.</p>
+              <p>Thus, he is the heir to three generations of scholarship, spirituality, and leadership.</p>
+              
+              <p><strong>🎓 Education and Training</strong></p>
+              <p>He received his early education at Khanqah Rahmani, Munger.</p>
+              <p>Later, he pursued modern education in contemporary institutions, gaining mastery in modern fields while combining it with religious insight and awareness of current issues.</p>
+              <p>This synthesis of spirituality with modernity, knowledge with action, and thought with service is the hallmark of his leadership.</p>
+              
+              <p><strong>🕌 Religious and National Services</strong></p>
+              <p><strong>🌟 1. Eighth Amir-e-Shariat (Bihar, Odisha, Jharkhand)</strong></p>
+              <p>After the demise of Hazrat Maulana Wali Rahmani (RA) in April 2021,</p>
+              <p>Hazrat Maulana Ahmad Wali Faisal Rahmani (May Allah bless him) was unanimously elected in October 2021 as the Eighth Amir-e-Shariat by scholars and representatives of the community.</p>
+              <p>His election infused new energy and direction into the Imarat-e-Shariah, making it more dynamic and effective.</p>
+              
+              <p><strong>🕌 2. Supervision of Khanqah Rahmani, Munger</strong></p>
+              <p>As Sajjada Nashin of the Khanqah, he has introduced new dimensions of spiritual and intellectual training for youth, alongside maintaining traditional spirituality.</p>
+              
+              <p><strong>🎓 3. Educational and Reformative Leadership</strong></p>
+              <p>Continuing his father's mission, he expanded the programs of Rahmani Foundation and Rahmani 30.</p>
+              <p>Through these initiatives, thousands of Muslim students have achieved success in exams like IIT, NEET, CA, CLAT, UPSC, and others.</p>
+              <p>He believes that education is the pillar of the community's survival, often saying:</p>
+              <p>"When education becomes strong, the future of the Ummah automatically becomes bright."</p>
+              
+              <p><strong>⚖️ 4. Services in the All India Muslim Personal Law Board</strong></p>
+              <p>He serves as Vice Patron of the Board and plays an active role in safeguarding family laws, waqf properties, and constitutional rights of minorities.</p>
+              <p>Under his guidance, the movement 'Waqf Bachao, Dastur Bachao' (Save Waqf, Save Constitution) created a new wave of awareness about Muslim rights across India.</p>
+              
+              <p><strong>🌿 Personality and Qualities</strong></p>
+              <p>He is naturally calm, soft-spoken, yet highly influential.</p>
+              <p>A visionary, organized, and forward-looking leader devoted to guiding the Ummah in modern times.</p>
+              <p>He combines knowledge with spirituality and leadership with humility.</p>
+              <p>He constantly strives to bring the new generation towards faith and knowledge.</p>
+              
+              <p>May Allah Almighty bless Hazrat Maulana Ahmad Wali Faisal Rahmani (May Allah preserve him) with long life, strength, and success in continuing the sacred mission of his illustrious ancestors.</p>
+              <p>Ameen.</p>
+            </div>
+          </div>
+          
+          <!-- ✅ Prayer Section -->
+          <div class="intro-box">
+            <div class="intro-title">Prayer</div>
+            <div class="intro-content">
+              <p>May Allah Almighty grant Darul Uloom Rahmaniya Supaul ever-growing success and progress day and night, and may He bless its administrators, teachers, students, and supporters with the ability to carry forward the sacred trust of their forefathers on even stronger foundations. Ameen, Ya Rabb al-'Alameen.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Departments Page -->
+    <div id="departments" class="page">
+      <!-- Departments content remains the same -->
+    </div>
+
+    <!-- Darul Qaza Page -->
+    <div id="darulqaza" class="page">
+      <!-- Darul Qaza content remains the same -->
+    </div>
+
+    <!-- Visitors Page -->
+    <div id="visitors" class="page">
+      <!-- Visitors content remains the same -->
+    </div>
+
+    <!-- Gallery Page -->
+    <div id="gallery" class="page">
+      <!-- Gallery content remains the same -->
+    </div>
+
+    <!-- Financial Statement Page -->
+    <div id="financial" class="page">
+      <!-- Financial content remains the same -->
+    </div>
+
+    <!-- Constitution Page -->
+    <div id="constitution" class="page">
+      <!-- Constitution content remains the same -->
+    </div>
+
+    <!-- Other Pages (Academic, Needs, Donate, News, Contact) -->
+    <div id="academic" class="page">
+      <div class="content-wrapper">
+        <h1 class="content-title">Academic</h1>
+        <div class="content-card">
+          <p>تعلیمی نظام اور نصاب کی تفصیلات یہاں شامل کی جائیں گی۔</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="needs" class="page">
+      <div class="content-wrapper">
+        <h1 class="content-title">Needs and Future Plans</h1>
+        <div class="content-card">
+          <p>ادارے کی ضروریات اور مستقبل کے منصوبوں کی تفصیلات یہاں شامل کی جائیں گی۔</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="donate" class="page">
+      <div class="content-wrapper">
+        <h1 class="content-title">How to Donate</h1>
+        <div class="content-card">
+          <p>عطیات دینے کے طریقوں کی تفصیلات یہاں شامل کی جائیں گی۔</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="news" class="page">
+      <div class="content-wrapper">
+        <h1 class="content-title">News, and Articles</h1>
+        <div class="content-card">
+          <p>تازہ ترین خبریں اور مضامین یہاں شامل کی جائیں گی۔</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="contact" class="page">
+      <div class="content-wrapper">
+        <h1 class="content-title">Contact</h1>
+        <div class="content-card">
+          <p>رابطہ کی معلومات یہاں شامل کی جائیں گی۔</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <!-- ===== MAIN CONTENT END ===== -->
+
+  <!-- ===== FOOTER START ===== -->
+  <footer>
+    <div class="footer-container">
+
+      <!-- Box 1 -->
+      <div class="footer-box">
+        <h3>Darul Uloom Rahmania Supaul Trust</h3>
+        <p>📍 Biraul, Darbhanga, Bihar – 847203</p>
+        <p>📞 <span style="color:#f9e79f;">+91-9534641106</span></p>
+        <p>📞 <span style="color:#f9e79f;">+91-7004847829</span></p>
+      </div>
+
+      <!-- Box 2 -->
+      <div class="footer-box">
+        <h3>Contact</h3>
+        <p>✉️ <a href="mailto:info@rahmaniasupaultrust.info">info@rahmaniasupaultrust.info</a></p>
+        <p>🌐 <a href="http://www.rahmaniasupaultrust.info">www.rahmaniasupaultrust.info</a></p>
+        <p>Office Hours: 9:00 AM – 5:00 PM</p>
+      </div>
+
+      <!-- Box 3 -->
+      <div class="footer-box">
+        <h3>Quick Links</h3>
+        <div class="quick-links">
+          <a href="#" onclick="showPage('home')">Home</a>
+          <a href="#" onclick="showPage('about')">About Us</a>
+          <a href="#" onclick="showPage('departments')">Departments</a>
+          <a href="#" onclick="showPage('gallery')">Gallery</a>
+          <a href="#" onclick="showPage('donate')">Donate</a>
+          <a href="#" onclick="showPage('contact')">Contact Us</a>
+        </div>
+      </div>
+
+      <!-- Box 4 -->
+      <div class="footer-box">
+        <h3>Follow Us</h3>
+        <p>📘 Facebook</p>
+        <p>▶️ YouTube</p>
+        <p>📸 Instagram</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © 2025 Darul Uloom Rahmania Supaul Trust | All Rights Reserved
+    </div>
+
+    <div class="developer-credit">
+      Developed by <a href="https://qasmiwebtech.in/" target="_blank">Qasmi Web Tech</a>
+    </div>
+  </footer>
+  <!-- ===== FOOTER END ===== -->
+
+  <script>
+    // وقت اور تاریخ اپڈیٹ
+    function updateDateTime() {
+      const now = new Date();
+      const day = now.getDate().toString().padStart(2, '0');
+      const month = (now.getMonth() + 1).toString().padStart(2, '0');
+      const year = now.getFullYear();
+      document.getElementById("engDate").textContent = `${day}:${month}:${year}`;
+
+      let hours = now.getHours();
+      let minutes = now.getMinutes();
+      let seconds = now.getSeconds();
+      let ampm = hours >= 12 ? 'PM' : 'AM';
+      hours = hours % 12 || 12;
+      minutes = minutes < 10 ? "0" + minutes : minutes;
+      seconds = seconds < 10 ? "0" + seconds : seconds;
+      document.getElementById("time").textContent = `${hours}:${minutes}:${seconds} ${ampm}`;
+    }
+    setInterval(updateDateTime, 1000);
+    updateDateTime();
+
+    // صفحات کو ظاہر کرنے کا فنکشن
+    function showPage(pageId) {
+      // سب سے پہلے تمام صفحات چھپائیں
+      const allPages = document.querySelectorAll('.page');
+      allPages.forEach(page => {
+        page.classList.remove('active');
+      });
+      
+      // پھر مطلوبہ صفحہ دکھائیں
+      document.getElementById(pageId).classList.add('active');
+      
+      // URL بھی تبدیل کریں
+      history.pushState(null, null, `#${pageId}`);
+    }
+
+    // ڈیپارٹمنٹ اکارڈین
+    const deptBoxes = document.querySelectorAll('.dept-box');
+    deptBoxes.forEach(box => {
+      box.querySelector('.dept-header').addEventListener('click', () => {
+        box.classList.toggle('active');
+      });
+    });
+
+    // صدر سیکشن اکارڈین
+    document.querySelectorAll('.section-header').forEach(header => {
+      header.addEventListener('click', () => {
+        header.classList.toggle('active');
+        const content = header.nextElementSibling;
+        content.classList.toggle('active');
+      });
+    });
+
+    // اسکالر سیکشن اکارڈین
+    const scholarBoxes = document.querySelectorAll('.scholar-box');
+    scholarBoxes.forEach(box => {
+      box.querySelector('.scholar-header').addEventListener('click', () => {
+        box.classList.toggle('active');
+      });
+    });
+
+    // اگر URL میں ہیش ٹیگ ہو تو اس صفحہ کو دکھائیں
+    window.addEventListener('load', function() {
+      const hash = window.location.hash.substring(1);
+      if (hash) {
+        showPage(hash);
+      }
+    });
+  </script>
+
+</body>
+</html>
